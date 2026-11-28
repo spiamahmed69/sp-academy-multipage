@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /login/
+Disallow: /register/
+Disallow: /cart/
+Sitemap: https://sp-academy-bd.netlify.app/sitemap.xml
